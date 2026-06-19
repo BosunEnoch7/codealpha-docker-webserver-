@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeAlpha Task 4 Dockerized Web Server project by Olatubosun Enoch David">
+  <title>CodeAlpha Task 4 | Dockerized Web Server</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="brand" href="#">CodeAlpha DevOps</a>
+      <span class="nav-badge">Task 4</span>
+    </nav>
+
+    <div class="hero-content">
+      <p class="eyebrow">Docker | Nginx | Container Deployment</p>
+      <h1>CodeAlpha Task 4 &ndash; Dockerized Web Server</h1>
+      <p class="hero-summary">
+        A professional static web server project deployed with Docker and Nginx.
+      </p>
+
+      <div class="profile-card" aria-label="Project owner">
+        <p class="profile-name">Olatubosun Enoch David</p>
+        <p class="profile-role">DevOps Engineer | AWS Cloud Engineer | Linux Systems Administrator</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section about-section" id="about">
+      <div class="section-heading">
+        <p class="section-label">About Project</p>
+        <h2>Static website served from an Nginx Docker container</h2>
+      </div>
+      <p>
+        This project demonstrates how a simple website can be packaged into a
+        Docker image, deployed as a container, exposed through a local port, and
+        monitored with a health check. It is intentionally beginner-friendly
+        while still following professional DevOps project structure.
+      </p>
+    </section>
+
+    <section class="section" id="technologies">
+      <div class="section-heading">
+        <p class="section-label">Technology Stack</p>
+        <h2>Tools used in this project</h2>
+      </div>
+
+      <div class="tech-grid">
+        <article class="tech-card">
+          <span>01</span>
+          <h3>Docker</h3>
+          <p>Packages the web server and static files into a portable container image.</p>
+        </article>
+        <article class="tech-card">
+          <span>02</span>
+          <h3>Nginx</h3>
+          <p>Serves the static website efficiently inside the container.</p>
+        </article>
+        <article class="tech-card">
+          <span>03</span>
+          <h3>Docker Compose</h3>
+          <p>Defines the container name, build settings, ports, restart policy, and health checks.</p>
+        </article>
+        <article class="tech-card">
+          <span>04</span>
+          <h3>HTML</h3>
+          <p>Provides the semantic structure for the website content.</p>
+        </article>
+        <article class="tech-card">
+          <span>05</span>
+          <h3>CSS</h3>
+          <p>Creates the responsive layout, spacing, colors, and visual polish.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section architecture-section" id="architecture">
+      <div class="section-heading">
+        <p class="section-label">Docker Architecture</p>
+        <h2>How traffic reaches the website</h2>
+      </div>
+
+      <div class="architecture-flow" aria-label="Docker architecture flow">
+        <div class="flow-item">Browser</div>
+        <div class="flow-arrow">Port 8080</div>
+        <div class="flow-item">Docker Container</div>
+        <div class="flow-arrow">Port 80</div>
+        <div class="flow-item">Nginx Web Server</div>
+        <div class="flow-arrow">Serves</div>
+        <div class="flow-item">Static Website</div>
+      </div>
+
+      <p class="architecture-note">
+        The host machine listens on <strong>localhost:8080</strong>. Docker maps
+        that traffic to port <strong>80</strong> inside the container, where Nginx
+        serves the files from the web root.
+      </p>
+    </section>
+
+    <section class="status-section" id="status">
+      <div>
+        <p class="section-label">Project Status</p>
+        <h2>Ready for Docker deployment</h2>
+        <p>
+          The website layer is complete. Next, it will be copied into an Nginx
+          image and managed through Docker commands.
+        </p>
+      </div>
+      <div class="status-card">
+        <span class="status-dot" aria-hidden="true"></span>
+        <p>Project Status: Running in Docker</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>CodeAlpha DevOps Internship Task 4</p>
+    <p>Dockerized Web Server by Olatubosun Enoch David</p>
+  </footer>
+</body>
+</html>

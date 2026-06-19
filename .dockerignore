@@ -1,0 +1,12 @@
+.git
+.gitignore
+screenshots
+*.log
+.dockerignore
+.vscode
+.idea
+node_modules
+dist
+build
+*.tar
+*.tmp
