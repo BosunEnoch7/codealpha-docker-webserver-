@@ -101,7 +101,7 @@ docker compose version
 Clone the repository:
 
 ```powershell
-git clone https://github.com/YOUR-USERNAME/codealpha-docker-webserver.git
+git clone https://github.com/BosunEnoch7/codealpha-docker-webserver-.git
 ```
 
 Move into the project directory:
