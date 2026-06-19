@@ -182,10 +182,6 @@ docker rm codealpha-task4-nginx-webserver
 
 ## Screenshots
 
-### Application Running
-
-![Application Running](screenshots/browser-output.png)
-
 ### Docker Container Running
 
 ![Docker Container Running](screenshots/docker-ps.png)
@@ -193,6 +189,10 @@ docker rm codealpha-task4-nginx-webserver
 ### Docker Image Build
 
 ![Docker Image Build](screenshots/docker-build.png)
+
+### Application Running
+
+![Application Running](screenshots/browser-output.png)
 
 ## Troubleshooting
 
